@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tako Tori - Hololive EN Renamer",
+  "version": "1.0.0",
+  "description": "Renames the hololive English YouTube channel to Tako Tori Ch. Hololive EN and replaces the profile picture.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
